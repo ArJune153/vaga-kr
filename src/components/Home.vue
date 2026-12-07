@@ -144,7 +144,7 @@ body {
   margin-top: 20px; /* เพิ่มระยะห่างจากข้อความ */
   flex-wrap: wrap; /* ให้ปุ่มเปลี่ยนบรรทัดเมื่อจอเล็ก */
   margin-bottom: 3.25rem;
-  margin-ton:15rem;
+  margin-top:15rem;
 }
 
 .button-container a {
