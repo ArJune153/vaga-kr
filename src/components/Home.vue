@@ -1,5 +1,6 @@
 <template>
   <div class="container-home">
+   <img class="img-logo" :src="require('@/assets/j1gold.gif')" alt="Background Image"/>
     <div class="button-container">
     <a href="https://lin.ee/T9nwcnl" class="custom-button1">
          ✨
@@ -144,7 +145,6 @@ body {
   margin-top: 20px; /* เพิ่มระยะห่างจากข้อความ */
   flex-wrap: wrap; /* ให้ปุ่มเปลี่ยนบรรทัดเมื่อจอเล็ก */
   margin-bottom: 3.25rem;
-  margin-top:15rem;
 }
 
 .button-container a {
