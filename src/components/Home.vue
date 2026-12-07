@@ -30,6 +30,10 @@ body {
   font-family: Arial, sans-serif;
   background-color: #111;
 }
+.container-home{
+  display: flex;
+  justify-content: center;
+}
 
 .rw-container {
       display: grid;
